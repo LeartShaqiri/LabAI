@@ -1,0 +1,8 @@
+elevenlabs
+pyaudio
+openai
+python-dotenv
+pillow
+langchain-community
+langchain
+requests
